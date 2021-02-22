@@ -18,7 +18,6 @@ The ASPC production machines also need occasional blade replacements due to wear
 * Needs to be able to store:
 > * Part information especially part numbers
 > * Productions timestamps
-> * Availability of stores
 > * Other vital information
 ### Communication with PLEX cloud
 * Regular or intermittent communication as decided by user
