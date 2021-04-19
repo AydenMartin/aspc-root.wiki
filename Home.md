@@ -6,4 +6,3 @@ Links to deliverables :
 
 [Sprint 3 Report](https://github.com/AydenMartin/aspc-root/blob/main/Sprint%203%20Report.pdf)
 
-[Abstract](https://github.com/AydenMartin/aspc-root/blob/main/Abstract.pdf)
