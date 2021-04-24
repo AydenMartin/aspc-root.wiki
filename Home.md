@@ -10,3 +10,5 @@ Links to deliverables :
 
 [Sprint 5 - Report](https://github.com/AydenMartin/aspc-root/blob/main/Sprint%205%20Report.pdf)
 
+[Lightening_talk](https://drive.google.com/drive/u/1/search?q=Lightning_Talk)
+
