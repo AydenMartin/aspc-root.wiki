@@ -16,3 +16,4 @@ Links to deliverables :
 
 [Demo Video](https://drive.google.com/file/d/1sQtW_KJOEIt3r5FJPdWRqb0nSP8yAsSC/view)
 
+[Final Report](https://github.com/AydenMartin/aspc-root/blob/main/Final%205%20Report.pdf)
