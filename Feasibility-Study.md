@@ -1,4 +1,4 @@
-# Feasibility Study - Automatic Spring Products Corp. - Root
+# Initial Feasibility Study - Automatic Spring Products Corp. - Root
 ## Background
 Automatic Spring Products Corp. currently has a set of production equipment mainly involved in shaping and cutting steel spools. At this time, it is necessary for employees to manually complete jobs by leaving the workcenter and utilize a PLEX kiosk to update the job status and start the next production process. Additionally, any time that the workcenter is not in production mode, consumed materials are not updated in the system. This is problematic as some material is used during setup, leading to an overestimation of available resources for production and a resultant inability to complete jobs. Our root server, using the sensors being set up by another team, should automate the communication with PLEX API’s and accurately track resource consumption during all phases of production. Our server should also be able to modify workcenter status based on data from the mesh network being set up by the other team.
 
